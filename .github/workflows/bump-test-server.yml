@@ -90,7 +90,7 @@ jobs:
       - uses: actions/setup-node@v7
         if: env.refreshed == 'true'
         with:
-          node-version: 24
+          node-version: 26
       - name: Format the fetched metadata
         if: env.refreshed == 'true'
         env:
